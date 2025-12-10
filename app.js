@@ -6,7 +6,7 @@ const score = document.querySelector("#score");
 let timeID = null;
 let hitPosition;
 let result = 0;
-let currentTime = 10;
+let currentTime = 60;
 
 function randomSquare() {
     squares.forEach((square) => {
